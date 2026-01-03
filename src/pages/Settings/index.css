@@ -1,0 +1,64 @@
+.settings-container {
+  background-color: #fff;
+  padding: 42px;
+  border-radius: 6px;
+  width: 100%;
+  border: 1px solid var(--System-Grey-2, #e7e7e7);
+  background: var(--White-Default, #fff);
+
+  /* 2x Inner Shadow */
+  box-shadow: 0px 1px 2px 0px rgba(40, 40, 40, 0.04) inset;
+}
+.setting-input {
+  display: flex;
+  padding: 10px 12px;
+  align-items: center;
+  width: 320px;
+  gap: 10px;
+  align-self: stretch;
+  border-radius: 8px;
+  border: 1px solid var(--System-Grey-2, #e7e7e7);
+  background: var(--White-Default, #fff);
+
+  /* 2x Inner Shadow */
+  box-shadow: 0px 1px 2px 0px rgba(40, 40, 40, 0.04) inset;
+}
+.settings-container-set {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.settings-container-set-right {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: start;
+  gap: 24px;
+}
+.settings-container-set-left {
+  width: 20%;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  flex-direction: column;
+  gap: 12px;
+}
+.settings-container-set-right-title {
+  color: var(--Grey-900, #171717);
+
+  /* Body/Semibold */
+  font-family: Inter;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px; /* 150% */
+  margin-bottom: 4px;
+}
+.settings-container-set-right-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}

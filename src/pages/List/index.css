@@ -1,0 +1,62 @@
+.list-header {
+  color: var(--Grey-900, #171717);
+  text-align: left;
+  /* H4/Medium */
+  width: 100%;
+  font-family: Inter;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 40px; /* 125% */
+}
+.list-header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.list-export-csv {
+  padding: 8px 24px;
+  background-color: #007bed;
+  color: var(--Grey-900, #fff);
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100px;
+  font-family: Inter;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.list-container {
+  padding: 24px;
+  width: 100%;
+  background-color: #fff;
+  border: 1px solid var(--System-Grey-2, #e7e7e7);
+  background: var(--White-Default, #fff);
+  border-radius: 8px;
+  overflow: hidden;
+  /* 2x Inner Shadow */
+  box-shadow: 0px 1px 2px 0px rgba(40, 40, 40, 0.04) inset;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+th,
+td {
+  border: 1px solid #dddddd;
+  text-align: left;
+  padding: 8px;
+  overflow: scroll;
+  border-radius: 8px;
+}
+th {
+  background-color: #f2f2f2;
+}
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}

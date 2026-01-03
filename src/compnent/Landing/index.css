@@ -1,0 +1,80 @@
+.landing-header-container {
+  height: 20px;
+  /* width: 100%; */
+  background-color: rgb(255, 255, 255);
+  margin: 0px 40px;
+  margin-top: 12px;
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.landing-header-logo {
+  height: 32px;
+  display: flex;
+  gap: 8px;
+  padding: 4px;
+  align-items: center;
+  justify-content: center;
+}
+.landing-navs-container {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+  padding-right: 24px;
+  border-right: 1px solid #ededed;
+}
+.landing-navs {
+  color: #4b4a4a90;
+  cursor: pointer;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px; /* 150% */
+}
+.landing-btn-right {
+  display: flex;
+  align-items: center;
+  /* gap: 8px; */
+  justify-content: center;
+}
+.landing-btn-right-btns {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  padding-left: 24px;
+}
+.landing-btn-login {
+  padding: 4px 32px;
+  cursor: pointer;
+  color: #007bed;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px; /* 150% */
+  border-radius: 40px;
+  border: 1px solid #007bed;
+  background: #fff;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.landing-btn-contact {
+  padding: 4px 32px;
+  cursor: pointer;
+  color: #fff;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px; /* 150% */
+  border-radius: 40px;
+  border: 1px solid #007bed;
+  background: #007bed;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}

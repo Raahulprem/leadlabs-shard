@@ -1,0 +1,115 @@
+.app-header-container {
+  /* background-color: #007bed; */
+}
+.app-header-container-top {
+  padding: 12px 40px 12px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--Grey-50, #e7e7e7);
+}
+.app-header-container-top-left {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.app-header-container-top-right-btns {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding-right: 24px;
+  border-right: 1px solid #e7e7e7;
+}
+.app-header-container-top-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.app-header-container-top-right-img {
+  padding-left: 24px;
+}
+.app-header-container-top-right-btns-txt {
+  color: var(--Grey-600, #585858);
+
+  /* Label/Regular */
+  font-family: Inter;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px; /* 142.857% */
+}
+.app-header-container-nav-container {
+  padding: 0 40px;
+  margin: 0 4px;
+  margin-top: 16px;
+  border-bottom: 1px solid var(--Grey-50, #e7e7e7);
+  display: flex;
+  /* width: 100%; */
+  align-items: center;
+  justify-content: center;
+}
+.app-header-container-nav {
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 24px;
+  width: 100%;
+  max-width: 1440px;
+}
+.app-header-container-nav-item {
+  padding: 8px 0;
+  color: var(--Grey-600, #585858);
+
+  /* Label/Medium */
+  font-family: Inter;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 20px; /* 142.857% */
+}
+.app-header-container-nav-item-txt {
+  padding: 6px 8px;
+  border-radius: 4px;
+  background-color: #e7e7e760;
+  cursor: pointer;
+}
+.home-body-title-section-container {
+  width: 90%;
+  padding: 32px 5% 24px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* border-bottom: 1px solid var(--Grey-50, #e7e7e7); */
+}
+.home-body-title-section {
+  display: flex;
+  width: 100%;
+  max-width: 1440px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  background: #fff;
+}
+.home-body-title-section-header {
+  color: var(--Grey-900, #171717);
+
+  /* H4/Medium */
+  font-family: Inter;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 40px; /* 125% */
+}
+.home-body-title-section-sub {
+  color: var(--Grey-500, #707070);
+
+  /* Label/Regular */
+  font-family: Inter;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px; /* 142.857% */
+}
